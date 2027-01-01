@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey, I'm Lasta! 👋
 
-<!--
-**lasta63g/lasta63g** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Student | Aspiring Data Analyst
 
-Here are some ideas to get you started:
+Interested in exploring data, understanding patterns, and learning how technology can solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌱 Currently Learning
+- Python for Data Analytics
+- SQL and Database Management
+- Statistics and Data Visualization
+
+### 💡 Interests
+- Data Analytics & Visualization
+- Artificial Intelligence
+- Software Development
+
+### 📫 Connect With Me
+- GitHub: [@lasta63g](https://github.com/lasta63g)
+- LinkedIn: [Your LinkedIn URL](YOUR_LINKEDIN_URL)
