@@ -1,7 +1,7 @@
 
 <h1 align="center">Hey, I'm Lasta! 👋</h1>
 
-<h3 align="center">Computer Science Student | Aspiring Data Analyst</h3>
+<h3 align="center">Computer Science Student</h3>
 
 <p align="center">
   Interested in exploring data, understanding patterns, and learning how technology can solve real-world problems.
