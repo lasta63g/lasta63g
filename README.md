@@ -1,21 +1,32 @@
-# Hey, I'm Lasta! 👋
 
-### Computer Science Student | Aspiring Data Analyst
+<h1 align="center">Hey, I'm Lasta! 👋</h1>
 
-Interested in exploring data, understanding patterns, and learning how technology can solve real-world problems.
+<h3 align="center">Computer Science Student | Aspiring Data Analyst</h3>
+
+<p align="center">
+  Interested in exploring data, understanding patterns, and learning how technology can solve real-world problems.
+</p>
 
 ---
 
 ### 🌱 Currently Learning
-- Python for Data Analytics
-- SQL and Database Management
-- Statistics and Data Visualization
+
+- Python
+- SQL
+- Statistics
+- Data Visualization
 
 ### 💡 Interests
-- Data Analytics & Visualization
-- Artificial Intelligence
-- Software Development
+
+Data Analytics · Artificial Intelligence · Software Development
 
 ### 📫 Connect With Me
-- GitHub: [@lasta63g](https://github.com/lasta63g)
-- LinkedIn: [Your LinkedIn URL](YOUR_LINKEDIN_URL)
+
+<p align="left">
+  <a href="https://github.com/lasta63g">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/lasta-maharjan-88592035a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
